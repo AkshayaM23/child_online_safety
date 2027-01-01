@@ -1,0 +1,74 @@
+{% extends 'admin_home_extend.html' %}
+{% block body %}
+
+<div class="flex items-center justify-center min-h-[70vh] p-6">
+    <div class="w-full max-w-xl bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+
+        <div class="bg-indigo-900 px-8 py-6">
+            <div class="flex items-center justify-between text-white">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-amber-500 p-2 rounded-lg text-white">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-xl font-bold">Edit Tip Details</h2>
+                        <p class="text-indigo-200 text-xs">Update the information for your published tip</p>
+                    </div>
+                </div>
+                <span class="text-[10px] bg-indigo-800 px-2 py-1 rounded border border-indigo-700 font-mono">
+                    ID: #{{ data.id }}
+                </span>
+            </div>
+        </div>
+
+        <form action="/myapp/edit_tip_post/" method="post" class="p-8 space-y-6">
+            {% csrf_token %}
+            <input type="hidden" name="id" value="{{ data.id }}">
+
+            <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">
+                    Tip Title / Headline
+                </label>
+                <input
+                    type="text"
+                    name="tip"
+                    value="{{ data.tip }}"
+                    required
+                    placeholder="Enter tip headline..."
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-4 focus:ring-amber-500/10 focus:border-amber-500 transition-all outline-none text-gray-700 font-medium"
+                >
+            </div>
+
+            <div>
+                <label class="block text-sm font-bold text-gray-700 mb-2">
+                    Detailed Content
+                </label>
+                <textarea
+                    name="details"
+                    rows="6"
+                    required
+                    placeholder="Update the advice content..."
+                    class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-4 focus:ring-amber-500/10 focus:border-amber-500 transition-all outline-none text-gray-700 resize-none leading-relaxed"
+                >{{ data.details }}</textarea>
+            </div>
+
+            <div class="flex items-center space-x-4 pt-4">
+                <button type="submit" class="flex-1 bg-amber-500 hover:bg-amber-600 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg shadow-amber-100 active:scale-95 flex items-center justify-center">
+                    <i class="fas fa-sync-alt mr-2 text-sm"></i> Save Changes
+                </button>
+
+                <a href="javascript:history.back()" class="px-6 py-3.5 bg-gray-100 text-gray-500 font-bold rounded-xl hover:bg-gray-200 transition-colors text-center text-sm">
+                    Cancel
+                </a>
+            </div>
+        </form>
+
+        <div class="px-8 py-4 bg-gray-50 border-t border-gray-100">
+            <p class="text-[10px] text-gray-400 text-center uppercase tracking-widest font-bold">
+                <i class="fas fa-history mr-1"></i> Review changes carefully before updating
+            </p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

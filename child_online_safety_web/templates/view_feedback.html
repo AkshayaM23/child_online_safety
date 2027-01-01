@@ -1,0 +1,97 @@
+{% extends 'admin_home_extend.html' %}
+{% block body %}
+<body class="bg-gray-50 font-sans antialiased">
+
+    <nav class="bg-white border-b border-gray-200 py-4 mb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <a href="/admin_home" class="text-gray-400 hover:text-indigo-600 transition">
+                    <i class="fas fa-arrow-left text-lg"></i>
+                </a>
+                <h1 class="text-xl font-bold text-gray-800 tracking-tight">Parent Feedback Hub</h1>
+            </div>
+            <div class="flex items-center space-x-2">
+                <span class="text-sm font-medium text-gray-500">Average Rating:</span>
+                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-bold">
+                    <i class="fas fa-star mr-1"></i> 4.8
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-12">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center">
+                <div class="bg-indigo-50 p-3 rounded-lg text-indigo-600 mr-4"><i class="fas fa-comments fa-lg"></i></div>
+                <div>
+                    <p class="text-xs text-gray-500 uppercase font-bold">Total Reviews</p>
+                    <p class="text-xl font-black text-gray-800">{{ data|length }}</p>
+                </div>
+            </div>
+            </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-gray-50 border-b border-gray-100">
+                        <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase">Parent</th>
+                        <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase">Rating</th>
+                        <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase">Feedback Message</th>
+                        <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase text-right">Date</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-100">
+                    {% for i in data %}
+                    <tr class="feedback-card transition-all hover:bg-slate-50/50 group">
+                        <td class="px-6 py-5">
+                            <div class="flex items-center">
+                                <div class="h-10 w-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-700 font-bold border border-indigo-200">
+                                    {{ i.PARENT.name|slice:":1" }}
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-bold text-gray-900">{{ i.PARENT.name }}</p>
+                                    <p class="text-[10px] text-gray-400 uppercase tracking-tighter italic">Verified Parent</p>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td class="px-6 py-5">
+                            <div class="star-rating text-xs">
+                                <i class="fas fa-star"></i>
+                                <span class="ml-1 text-gray-700 font-bold text-sm">{{ i.rating }}</span>
+                            </div>
+                        </td>
+
+                        <td class="px-6 py-5">
+                            <div class="max-w-md">
+                                <p class="text-sm text-gray-600 leading-relaxed italic">
+                                    <i class="fas fa-quote-left text-gray-200 mr-2 text-xs"></i>
+                                    {{ i.feedback }}
+                                </p>
+                            </div>
+                        </td>
+
+                        <td class="px-6 py-5 text-right">
+                            <span class="text-xs font-medium text-gray-400">
+                                <i class="far fa-calendar-alt mr-1"></i> {{ i.date }}
+                            </span>
+                        </td>
+                    </tr>
+                    {% empty %}
+                    <tr>
+                        <td colspan="4" class="px-6 py-20 text-center">
+                            <div class="flex flex-col items-center opacity-30">
+                                <i class="fas fa-comment-slash text-5xl mb-4"></i>
+                                <p class="text-lg font-medium text-gray-500">No feedback submitted yet.</p>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+{% endblock %}

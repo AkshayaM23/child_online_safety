@@ -1,0 +1,86 @@
+{% extends 'admin_home_extend.html' %}
+{% block body %}
+
+<div class="p-8">
+    <div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+        <div>
+            <h2 class="text-2xl font-bold text-gray-800 flex items-center">
+                <i class="fas fa-lightbulb text-yellow-500 mr-3"></i> Parenting Tips & Guidance
+            </h2>
+            <p class="text-sm text-gray-500 mt-1">Manage the advice and updates shared with parents.</p>
+        </div>
+
+        <a href="/myapp/add_tips/" class="inline-flex items-center justify-center bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2.5 rounded-xl font-bold transition-all shadow-lg shadow-indigo-100 active:scale-95">
+            <i class="fas fa-plus mr-2 text-xs"></i> Create New Tip
+        </a>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <table class="w-full text-left border-collapse">
+            <thead>
+                <tr class="bg-gray-50 border-b border-gray-100">
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider w-1/4">Tip Title</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider w-1/3">Content Preview</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider">Date Published</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider text-right">Actions</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+                {% for i in data %}
+                <tr class="hover:bg-yellow-50/30 transition-colors group">
+                    <td class="px-6 py-5">
+                        <span class="text-sm font-bold text-gray-900 group-hover:text-indigo-600 transition-colors">
+                            {{ i.tip }}
+                        </span>
+                    </td>
+
+                    <td class="px-6 py-5 text-sm text-gray-500">
+                        <p class="line-clamp-2 leading-relaxed">
+                            {{ i.details }}
+                        </p>
+                    </td>
+
+                    <td class="px-6 py-5">
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-md text-[11px] font-medium bg-gray-100 text-gray-600">
+                            <i class="far fa-calendar-alt mr-1.5"></i> {{ i.date }}
+                        </span>
+                    </td>
+
+                    <td class="px-6 py-5 text-right">
+                        <div class="inline-flex items-center space-x-3">
+                            <a href="/myapp/edit_tips/{{ i.id }}" class="text-indigo-600 hover:text-indigo-900 font-bold text-xs flex items-center transition">
+                                <i class="fas fa-edit mr-1"></i> Edit
+                            </a>
+                            <div class="h-3 w-[1px] bg-gray-200"></div>
+                            <a href="/myapp/delete_tips/{{ i.id }}" class="text-rose-500 hover:text-rose-700 font-bold text-xs flex items-center transition" onclick="return confirm('Are you sure you want to delete this tip?')">
+                                <i class="fas fa-trash-alt mr-1"></i> Delete
+                            </a>
+                        </div>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4" class="px-6 py-20 text-center">
+                        <div class="flex flex-col items-center">
+                            <div class="h-16 w-16 bg-gray-50 rounded-full flex items-center justify-center mb-4">
+                                <i class="fas fa-book-open text-gray-300 text-2xl"></i>
+                            </div>
+                            <p class="text-gray-400 font-medium">No tips have been published yet.</p>
+                            <a href="/myapp/add_tips/" class="text-indigo-600 text-sm font-bold mt-2 hover:underline">Click here to start.</a>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="mt-8 bg-yellow-50 rounded-xl p-4 border border-yellow-100 flex items-start">
+        <i class="fas fa-info-circle text-yellow-600 mt-0.5 mr-3"></i>
+        <p class="text-xs text-yellow-800 leading-relaxed">
+            <strong>Pro Tip:</strong> Keep your tips concise and actionable. Parents are more likely to engage with tips that are under 200 characters and include specific steps.
+        </p>
+    </div>
+</div>
+
+{% endblock %}

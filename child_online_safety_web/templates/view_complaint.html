@@ -1,0 +1,81 @@
+{% extends 'admin_home_extend.html' %}
+{% block body %}
+
+<div class="p-6">
+    <div class="flex justify-between items-center mb-6">
+        <div>
+            <h2 class="text-2xl font-bold text-gray-800">Complaints Desk</h2>
+            <p class="text-sm text-gray-500 font-medium">Manage and resolve parent grievances</p>
+        </div>
+        <div class="bg-indigo-50 px-4 py-2 rounded-lg border border-indigo-100">
+            <span class="text-indigo-700 font-bold text-sm">
+                <i class="fas fa-inbox mr-2"></i>Total: {{ data|length }}
+            </span>
+        </div>
+    </div>
+
+    <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+        <table class="w-full text-left border-collapse">
+            <thead>
+                <tr class="bg-gray-50 border-b border-gray-100">
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider">Parent</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider">Complaint Details</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider">Date Filed</th>
+                    <th class="px-6 py-4 text-xs font-bold text-gray-500 uppercase tracking-wider text-center">Resolution Status</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+                {% for i in data %}
+                <tr class="hover:bg-slate-50/50 transition-colors group">
+                    <td class="px-6 py-4">
+                        <div class="flex items-center">
+                            <div class="h-8 w-8 rounded bg-gray-100 flex items-center justify-center text-gray-500 mr-3">
+                                <i class="fas fa-user text-xs"></i>
+                            </div>
+                            <span class="text-sm font-bold text-gray-900">{{ i.PARENT.name }}</span>
+                        </div>
+                    </td>
+
+                    <td class="px-6 py-4 text-sm text-gray-600 max-w-xs">
+                        <p class="truncate group-hover:whitespace-normal transition-all duration-300">
+                            {{ i.complaint }}
+                        </p>
+                    </td>
+
+                    <td class="px-6 py-4 text-sm text-gray-500">
+                        <i class="far fa-calendar-alt mr-2 text-gray-300"></i>{{ i.date }}
+                    </td>
+
+                    <td class="px-6 py-4 text-center">
+                        {% if i.reply == 'pending' %}
+                            <a href="/myapp/send_reply/{{ i.id }}" class="inline-flex items-center bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all shadow-sm active:scale-95">
+                                <i class="fas fa-reply mr-2"></i> Send Reply
+                            </a>
+                        {% else %}
+                            <div class="text-left bg-emerald-50 border border-emerald-100 p-3 rounded-lg">
+                                <div class="text-[10px] font-bold text-emerald-700 uppercase mb-1 flex items-center">
+                                    <i class="fas fa-check-double mr-1 text-[8px]"></i> Resolved
+                                </div>
+                                <p class="text-xs text-emerald-800 leading-tight">
+                                    {{ i.reply }}
+                                </p>
+                            </div>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4" class="px-6 py-12 text-center">
+                        <div class="flex flex-col items-center">
+                            <i class="fas fa-check-circle text-4xl text-emerald-100 mb-3"></i>
+                            <p class="text-gray-400 font-medium">Inbox clear! No complaints found.</p>
+                        </div>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+
+{% endblock %}

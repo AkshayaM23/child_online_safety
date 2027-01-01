@@ -1,0 +1,3327 @@
+[
+    {
+        "timestamp": "2025-12-19T12:08:51.699016",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:08:53.451347",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:08:58.522924",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Search",
+            "window_title": "Search",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:04.700435",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:11.817155",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Search",
+            "window_title": "Search",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:15.871420",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Chrome",
+            "window_title": "Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:17.895953",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "(81) WhatsApp - Google Chrome",
+            "window_title": "(81) WhatsApp - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:19.952479",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:22.994160",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:25.050397",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Search",
+            "window_title": "Search",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:30.162846",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Chrome",
+            "window_title": "Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:31.186139",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "simple_icons license | Flutter package - Google Chrome",
+            "window_title": "simple_icons license | Flutter package - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:33.243084",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:37.292648",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "facebook - Google Search - Google Chrome",
+            "window_title": "facebook - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:40.367421",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:44.480894",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:45.530089",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook - Google Chrome",
+            "window_title": "Facebook - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:46.057418",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.facebook.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:49.676492",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:09:55.869931",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:04.027057",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:16.206523",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook - Google Chrome",
+            "window_title": "Facebook - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:18.339346",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:19.282350",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:20.293760",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:24.531413",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:25.546788",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "window_title": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:26.064404",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dflipkart%26oq%3Dflipkart%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DWPNEaZ7pFrObseMPkuzS4Qc&q=EgRnSogNGNjmk8oGIjBNF3oeRI9RqLrhJhJDObUEom2wSq2jrbThKiecekQUIE8OD3-ivfMKxdajUYP9nmgyAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:54.211820",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook - Google Chrome",
+            "window_title": "Facebook - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:55.226174",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "window_title": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:57.280017",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:57.667188",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:10:58.702592",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:02.431703",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:03.046178",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Damazone%26oq%3Damazone%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDM2ODdqMGo3qAIAsAIA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DffNEaf7TNaqcseMPhKCdsAs&q=EgRnSogNGP7mk8oGIjDOnHMugD9bdnM9KYNsxetP4VPavc27eYkkMs3sNmD93X8zTu7ubB3d2QD1SF0VAugyAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:03.475048",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=amazone&oq=amazone&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM2ODdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=ffNEaf7TNaqcseMPhKCdsAs - Google Chrome",
+            "window_title": "https://www.google.com/search?q=amazone&oq=amazone&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM2ODdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=ffNEaf7TNaqcseMPhKCdsAs - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:05.561026",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:06.056997",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:07.080840",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:11.718372",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:12.296756",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dfacebook%26oq%3Dfacebook%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJNDM2MWowajE1qAICsAIB%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3Dh_NEaaTpEMWZnesPl-nB4QQ&q=EgRnSogNGIfnk8oGIjBni37MohuRj_IeAOZIT0otyWJ6KRIUA9uTfU8Vdz_780_mkMwjx-qFKGnNIYEBYPgyAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:12.738572",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=facebook&oq=facebook&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJNDM2MWowajE1qAICsAIB&sourceid=chrome&ie=UTF-8&sei=h_NEaaTpEMWZnesPl-nB4QQ - Google Chrome",
+            "window_title": "https://www.google.com/search?q=facebook&oq=facebook&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRg80gEJNDM2MWowajE1qAICsAIB&sourceid=chrome&ie=UTF-8&sei=h_NEaaTpEMWZnesPl-nB4QQ - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:16.827375",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=amazone&oq=amazone&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM2ODdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=ffNEaf7TNaqcseMPhKCdsAs - Google Chrome",
+            "window_title": "https://www.google.com/search?q=amazone&oq=amazone&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM2ODdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=ffNEaf7TNaqcseMPhKCdsAs - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:17.878624",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "window_title": "https://www.google.com/search?q=flipkart&oq=flipkart&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDM3MzlqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&sei=WPNEaZ7pFrObseMPkuzS4Qc - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:18.921128",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook - Google Chrome",
+            "window_title": "Facebook - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:20.985502",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:21.498561",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=143.0.7499.110); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11212d3\n\t0x1121314\n\t0xf0e6dd\n\t0xefc4cc\n\t0xefd456\n\t0xf0f167\n\t0xeec5bb\n\t0xf8afd1\n\t0xf7b4b3\n\t0xf4d321\n\t0xf4e1d4\n\t0x1375314\n\t0x13708cb\n\t0x138d1aa\n\t0x113b1d8\n\t0x11431dd\n\t0x11295d8\n\t0x1129799\n\t0x1113b28\n\t0x76f9fcc9\n\t0x77d682ae\n\t0x77d6827e\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:23.072755",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Search",
+            "window_title": "Search",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:28.125307",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Chrome",
+            "window_title": "Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:30.181059",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:34.246813",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Chat | Z.ai Chat - Free AI powered by GLM-4.6 & GLM-4.5 - Google Chrome",
+            "window_title": "New Chat | Z.ai Chat - Free AI powered by GLM-4.6 & GLM-4.5 - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:36.284430",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:37.360408",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:41.434554",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "flipkart - Google Search - Google Chrome",
+            "window_title": "flipkart - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:11:44.490172",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Online Shopping India Mobile, Cameras, Lifestyle & more Online @ Flipkart.com - Google Chrome",
+            "window_title": "Online Shopping India Mobile, Cameras, Lifestyle & more Online @ Flipkart.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:01.767741",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "requirements.txt - nnnnn - Visual Studio Code",
+            "window_title": "requirements.txt - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:16.003054",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:44.389694",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Index - Story Bootstrap Template and 7 more pages - Personal - Microsoft\u200b Edge",
+            "window_title": "Index - Story Bootstrap Template and 7 more pages - Personal - Microsoft\u200b Edge",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:47.498023",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Online Shopping India Mobile, Cameras, Lifestyle & more Online @ Flipkart.com - Google Chrome",
+            "window_title": "Online Shopping India Mobile, Cameras, Lifestyle & more Online @ Flipkart.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:49.628345",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:12:57.896731",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "amazon - Google Search - Google Chrome",
+            "window_title": "amazon - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:13:07.293234",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:13:18.622554",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in - Google Chrome",
+            "window_title": "Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:13:20.671408",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:13:26.783485",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "myntra - Google Search - Google Chrome",
+            "window_title": "myntra - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:13:34.913572",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:14:58.948948",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "myntra - Google Search - Google Chrome",
+            "window_title": "myntra - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:15:05.108541",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Docs - Google Chrome",
+            "window_title": "Google Docs - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:15:09.249122",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "SecureKnock: Smart Video Doorbell with Face Matching and Crime Reporting new - Google Docs - Google Chrome",
+            "window_title": "SecureKnock: Smart Video Doorbell with Face Matching and Crime Reporting new - Google Docs - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:15:29.882523",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:15:32.987385",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "WhatsApp Web - Google Chrome",
+            "window_title": "WhatsApp Web - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:15:34.133318",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "WhatsApp - Google Chrome",
+            "window_title": "WhatsApp - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:16:04.737724",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "(81) WhatsApp - Google Chrome",
+            "window_title": "(81) WhatsApp - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:16:11.891737",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Open",
+            "window_title": "Open",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:16:14.951696",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "(81) WhatsApp - Google Chrome",
+            "window_title": "(81) WhatsApp - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:16:55.759760",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:17:07.121346",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_monitor.py - nnnnn - Visual Studio Code",
+            "window_title": "activity_monitor.py - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:17:17.461991",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "(81) WhatsApp - Google Chrome",
+            "window_title": "(81) WhatsApp - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:17:19.556541",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:18:24.042795",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_monitor.py - nnnnn - Visual Studio Code",
+            "window_title": "activity_monitor.py - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:18:26.144716",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:19:23.032464",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "SQLyog Community 64 - [New Connection/courtcase - root@localhost* ]",
+            "window_title": "SQLyog Community 64 - [New Connection/courtcase - root@localhost* ]",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:19:28.231081",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "activity_log.json - nnnnn - Visual Studio Code",
+            "window_title": "activity_log.json - nnnnn - Visual Studio Code",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-19T12:19:41.655328",
+        "event": "SESSION_END",
+        "details": {
+            "status": "manual stop"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:11.336972",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:12.371059",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:23.541337",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:25.583424",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:29.646622",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:30.665920",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:32.583936",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.facebook.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:34.720906",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:35.706722",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e52b\n\t0xf9c635\n\t0xfcb3a6\n\t0xfc6ed1\n\t0xfc6846\n\t0xf2ebfd\n\t0xf2f18e\n\t0xf2f65d\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0xf2e7ab\n\t0xf2ddf7\n\t0x15117af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:35.740561",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:38.800061",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:41.839385",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:21:42.868599",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:07.112514",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:10.180282",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:11.201047",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "System",
+            "window_title": "C:\\Windows\\System32\\cmd.exe",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:13.233054",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:14.263420",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "System",
+            "window_title": "C:\\Windows\\System32\\cmd.exe",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:18.331196",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:22.386304",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "System",
+            "window_title": "C:\\Windows\\System32\\cmd.exe",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:32.496449",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:33.893127",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:34.942362",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:35.970276",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:37.001591",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:37.128597",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.facebook.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:48.118464",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\requirements.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:48.349638",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e52b\n\t0xf9c635\n\t0xfcb3a6\n\t0xfc6ed1\n\t0xfc6846\n\t0xf2ebfd\n\t0xf2f18e\n\t0xf2f65d\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0xf2e7ab\n\t0xf2ddf7\n\t0x15117af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:51.179714",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:52.212726",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:22:58.309117",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:01.373731",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:04.425315",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:05.478007",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:06.503591",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:07.527439",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "YouTube - Google Chrome",
+            "window_title": "YouTube - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:12.533773",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.youtube.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:19.695522",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:19.807820",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e52b\n\t0xf9c635\n\t0xfcb3a6\n\t0xfc6ed1\n\t0xfc6846\n\t0xf2ebfd\n\t0xf2f18e\n\t0xf2f65d\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0xf2e7ab\n\t0xf2ddf7\n\t0x15117af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:42.221309",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:43.279246",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:45.341406",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Untitled - Google Chrome",
+            "window_title": "Untitled - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:46.377849",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "YouTube - Google Chrome",
+            "window_title": "YouTube - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:23:49.525209",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.youtube.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:06.618209",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:06.915224",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e52b\n\t0xf9c635\n\t0xfcb3a6\n\t0xfc6ed1\n\t0xfc6846\n\t0xf2ebfd\n\t0xf2f18e\n\t0xf2f65d\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0xf2e7ab\n\t0xf2ddf7\n\t0x15117af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:08.662208",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:09.683996",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:13.737273",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.geeksforgeeks.org - Google Chrome",
+            "window_title": "www.geeksforgeeks.org - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:16.774338",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Quick settings",
+            "window_title": "Quick settings",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:20.828487",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.geeksforgeeks.org - Google Chrome",
+            "window_title": "www.geeksforgeeks.org - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:24:22.864041",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Quick settings",
+            "window_title": "Quick settings",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:11.457588",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Understanding the Confusion Matrix in Machine Learning - GeeksforGeeks - Google Chrome",
+            "window_title": "Understanding the Confusion Matrix in Machine Learning - GeeksforGeeks - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:13.498349",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:15.543527",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Understanding the Confusion Matrix in Machine Learning - GeeksforGeeks - Google Chrome",
+            "window_title": "Understanding the Confusion Matrix in Machine Learning - GeeksforGeeks - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:18.580219",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:23.635080",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "ksrtc swift - Google Search - Google Chrome",
+            "window_title": "ksrtc swift - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:28.705942",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:30.740085",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:31.771016",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:45.316062",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:46.354923",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:48.401965",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:51.492667",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:55.953726",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:25:56.981828",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:00.049032",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:05.107938",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https - Google Chrome",
+            "window_title": "https - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:25.344696",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:38.078032",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:39.111756",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:40.145230",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:42.186606",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:26:42.634902",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:04.421026",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:04.992086",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e52b\n\t0xf9c635\n\t0xfcb3a6\n\t0xfc6ed1\n\t0xfc6846\n\t0xf2ebfd\n\t0xf2f18e\n\t0xf2f65d\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0xf2e7ab\n\t0xf2ddf7\n\t0x15117af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:09.564825",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:23.169772",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:24.214281",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:25.246486",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:34.394285",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:34.865068",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:36.474596",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:37.542579",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:40.527170",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:40.631202",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:41.558863",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:46.700476",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:47.736666",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=youtube&oq=youtube&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDMyOTFqMGo3qAIAsAIB&sourceid=chrome&ie=UTF-8&sei=_aRSaba8D_CcseMPqJ-XoQ8 - Google Chrome",
+            "window_title": "https://www.google.com/search?q=youtube&oq=youtube&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDMyOTFqMGo3qAIAsAIB&sourceid=chrome&ie=UTF-8&sei=_aRSaba8D_CcseMPqJ-XoQ8 - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:48.013454",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dyoutube%26oq%3Dyoutube%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDMyOTFqMGo3qAIAsAIB%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3D_aRSaba8D_CcseMPqJ-XoQ8&q=EhAkBQIB8AbA_oRPTB8NLVICGP3JysoGIjA89m1SuBoD38BmyN4OlQhTWTnZ2jnscMPxoi9vcMAwrKotPdw-iwechy6X_oLEYMoyAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:55.818949",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:56.273832",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dwhatsapp%2Bweb%26oq%3Dwhatsapp%2Bweb%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDMyMDdqMGo0qAIAsAIB%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DBqVSafb3IqKwwcsPk-CRUQ&q=EhAkBQIB8AbA_oRPTB8NLVICGIbKysoGIjBgkprbzHFdj_cNTxIBV7kYSQxbr7J-UumBLc_FculQGFIAQqqjMGD60xS4NGuAB8syAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:56.840019",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "https://www.google.com/search?q=whatsapp+web&oq=whatsapp+web&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDMyMDdqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8&sei=BqVSafb3IqKwwcsPk-CRUQ - Google Chrome",
+            "window_title": "https://www.google.com/search?q=whatsapp+web&oq=whatsapp+web&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCDMyMDdqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8&sei=BqVSafb3IqKwwcsPk-CRUQ - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:27:58.874177",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:01.329934",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: not connected to DevTools\n  (Session info: chrome=143.0.7499.170); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e6dd\n\t0xf4c4cc\n\t0xf4d456\n\t0xf5f167\n\t0xf3c5bb\n\t0xfdafd1\n\t0xfcb4b3\n\t0xf9d321\n\t0xf9e1d4\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0x11795d8\n\t0x1179799\n\t0x1163b28\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:01.915037",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:08.369367",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:09.418681",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:10.457631",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:11.490995",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:12.283502",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:12.590119",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:13.672650",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:13.963594",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:14.703930",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:14.991583",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:21.791601",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:24.836441",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Search - Google Chrome",
+            "window_title": "Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:25.854259",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:28:26.725752",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dwhatsapp%26oq%3Dwhatsapp%26gs_lcrp%3DEgZjaHJvbWUyBggAEEUYOdIBCDEyNjFqMGo3qAIAsAIA%26sourceid%3Dchrome%26ie%3DUTF-8%26sei%3DI6VSae7KF42XseMP5aW12Ao&q=EhAkBQIB8AbA_oRPTB8NLVICGKPKysoGIjCMDm1SDRFmImjdGuywOEQnWM7ZTVM5VJlDTEkJlqURkrwsj6BprMAbt-bBsQ-6e34yAVJaAUM",
+            "domain": "www.google.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:07.627561",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:08.665172",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:11.722609",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:12.751287",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:14.853277",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:22.945322",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:24.045136",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:25.078794",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:25.580672",
+        "event": "NEW_TAB_OR_WINDOW_OPENED",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:26.112954",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:26.602334",
+        "event": "ACTIVE_BROWSER_URL",
+        "details": {
+            "url": "chrome://new-tab-page/",
+            "domain": "new-tab-page"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:27.131946",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:31.181644",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:35.243605",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "gpooglemap - Google Search - Google Chrome",
+            "window_title": "gpooglemap - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:39.281951",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "google map - Google Search - Google Chrome",
+            "window_title": "google map - Google Search - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:41.317137",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Maps - Google Chrome",
+            "window_title": "Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:54.453924",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "D-Link Calicut, 7Q5M+3RQ, ANIXTER TECHNOLOGY, ABHISHEK CORNER, S.K TEMPLE ROAD, NEAR GANGA THEATER, CALICUT, Kozhikode, Kerala 673004 - Google Maps - Google Chrome",
+            "window_title": "D-Link Calicut, 7Q5M+3RQ, ANIXTER TECHNOLOGY, ABHISHEK CORNER, S.K TEMPLE ROAD, NEAR GANGA THEATER, CALICUT, Kozhikode, Kerala 673004 - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:55.474958",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "D-Link Calicut - Google Maps - Google Chrome",
+            "window_title": "D-Link Calicut - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:29:58.508978",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Maps - Google Chrome",
+            "window_title": "Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:30:04.573063",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "D-Link Calicut, 7Q5M+3RQ, ANIXTER TECHNOLOGY, ABHISHEK CORNER, S.K TEMPLE ROAD, NEAR GANGA THEATER, CALICUT, Kozhikode, Kerala 673004 - Google Maps - Google Chrome",
+            "window_title": "D-Link Calicut, 7Q5M+3RQ, ANIXTER TECHNOLOGY, ABHISHEK CORNER, S.K TEMPLE ROAD, NEAR GANGA THEATER, CALICUT, Kozhikode, Kerala 673004 - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:30:05.613963",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Regional institute and project center - Google Maps - Google Chrome",
+            "window_title": "Regional institute and project center - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:30:36.842613",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Regional Technologies - Google Maps - Google Chrome",
+            "window_title": "Regional Technologies - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:31:03.045148",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Maps - Google Chrome",
+            "window_title": "Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:31:05.072847",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Regional Technologies - Google Maps - Google Chrome",
+            "window_title": "Regional Technologies - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:31:12.134813",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Maps - Google Chrome",
+            "window_title": "Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:31:13.156724",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Regional Technologies - Google Maps - Google Chrome",
+            "window_title": "Regional Technologies - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:32:42.826798",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task View",
+            "window_title": "Task View",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:32:44.482326",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id: session deleted as the browser has closed the connection\nfrom disconnected: Unable to receive message from renderer\n  (Session info: chrome=143.0.7499.170); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x11712d3\n\t0x1171314\n\t0xf5e6dd\n\t0xf4ed49\n\t0xf4c94f\n\t0xf4d456\n\t0xf5f167\n\t0xf3c5bb\n\t0xfdafd1\n\t0xfcb4b3\n\t0xf9d321\n\t0xf9e1d4\n\t0x13c5314\n\t0x13c08cb\n\t0x13dd1aa\n\t0x118b1d8\n\t0x11931dd\n\t0x11795d8\n\t0x1179799\n\t0x1163b28\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:32:45.868467",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin Portal | Login and 1 more page - Personal - Microsoft\u200b Edge",
+            "window_title": "Admin Portal | Login and 1 more page - Personal - Microsoft\u200b Edge",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:32:48.208586",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task View",
+            "window_title": "Task View",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:32:50.236760",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Regional Technologies - Google Maps - Google Chrome",
+            "window_title": "Regional Technologies - Google Maps - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:47.675548",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:48.697350",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task View",
+            "window_title": "Task View",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:49.717047",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:51.759775",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task View",
+            "window_title": "Task View",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:53.805296",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:56.871874",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:57.891031",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:33:59.917638",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:34:01.941757",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:34:38.280776",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:34:48.418553",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:34:53.465922",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:34:56.509086",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:01.558243",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:04.602280",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:05.627469",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Search",
+            "window_title": "Search",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:10.693087",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:24.880008",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:25.902318",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:39.073821",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:40.088827",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select Administrator: Command Prompt",
+            "window_title": "Select Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:41.118240",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:47.211524",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:52.280137",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:35:58.358006",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:01.405880",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:03.453802",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select CSV file",
+            "window_title": "Select CSV file",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:06.514598",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:07.546658",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Permission Error",
+            "window_title": "Permission Error",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:09.593948",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:16.704802",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:17.723687",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:18.755061",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:21.794293",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt - python  G:/BTech/child_online_safety/child_online_safety_web/track/website_block_unblock.py",
+            "window_title": "Administrator: Command Prompt - python  G:/BTech/child_online_safety/child_online_safety_web/track/website_block_unblock.py",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:22.814680",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:38.979824",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:47.110155",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:51.187517",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:52.216600",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:36:58.297082",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:07.434035",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:12.507967",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select CSV file",
+            "window_title": "Select CSV file",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:14.557039",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:17.606725",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Permission Error",
+            "window_title": "Permission Error",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:21.686927",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Website Blocker",
+            "window_title": "Website Blocker",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:23.735345",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:39.932214",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:40.944172",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin Portal | Login and 1 more page - Personal - Microsoft\u200b Edge",
+            "window_title": "Admin Portal | Login and 1 more page - Personal - Microsoft\u200b Edge",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:42.980690",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:44.054807",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:47.095233",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:37:52.175751",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:11.365869",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:18.468132",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:20.496882",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select CSV file",
+            "window_title": "Select CSV file",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:22.538529",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:23.570329",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:27.639395",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:29.688715",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "python.exe",
+            "window_title": "C:\\Python310\\python.exe",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:31.730489",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:37.831868",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:40.878886",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:41.910968",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:45.971769",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.com - Google Chrome",
+            "window_title": "www.facebook.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:49.021055",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:50.069381",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:53.133468",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.com - Google Chrome",
+            "window_title": "www.facebook.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:55.176441",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.comwww.instagram.com - Google Chrome",
+            "window_title": "www.facebook.comwww.instagram.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:57.217841",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:38:58.251157",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:00.281284",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt - python  G:/BTech/child_online_safety/child_online_safety_web/track/website_block_unblock.py",
+            "window_title": "Administrator: Command Prompt - python  G:/BTech/child_online_safety/child_online_safety_web/track/website_block_unblock.py",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:01.306171",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.comwww.instagram.com - Google Chrome",
+            "window_title": "www.facebook.comwww.instagram.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:11.453328",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Instagram - Google Chrome",
+            "window_title": "Instagram - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:14.496213",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:18.549375",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:20.578061",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:23.642590",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:24.668856",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select CSV file",
+            "window_title": "Select CSV file",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:26.711282",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:28.760225",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:29.781576",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:30.814972",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:31.836002",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:32.861079",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Instagram - Google Chrome",
+            "window_title": "Instagram - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:42.975989",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:46.008636",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Instagram - Google Chrome",
+            "window_title": "Instagram - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:47.037036",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:48.055446",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:51.107996",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:52.129935",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:54.177663",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Instagram - Google Chrome",
+            "window_title": "Instagram - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:56.305100",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:57.331952",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:58.371702",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:39:59.394067",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:00.420789",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Instagram - Google Chrome",
+            "window_title": "Instagram - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:06.504388",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "YouTube - Google Chrome",
+            "window_title": "YouTube - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:07.528210",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:08.555847",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:10.595147",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select Administrator: Command Prompt",
+            "window_title": "Select Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:11.672076",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Administrator: Command Prompt",
+            "window_title": "Administrator: Command Prompt",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:16.742543",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:18.787398",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:19.821391",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:20.855749",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:22.898430",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:23.923314",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:24.961232",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:27.002121",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:30.083443",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:31.110845",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:32.134700",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:33.163751",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "python.exe",
+            "window_title": "C:\\Python310\\python.exe",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:34.194156",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:36.239797",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:39.288229",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.com - Google Chrome",
+            "window_title": "www.facebook.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:45.373173",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:48.416968",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:50.455563",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Error",
+            "window_title": "Error",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:53.515010",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:54.536530",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Select CSV file",
+            "window_title": "Select CSV file",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:55.570490",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:56.601649",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Success",
+            "window_title": "Success",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:57.634726",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin | Site Controller",
+            "window_title": "Admin | Site Controller",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:40:59.665661",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:00.689595",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "www.facebook.com - Google Chrome",
+            "window_title": "www.facebook.com - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:02.719922",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Facebook \u2013 log in or sign up - Google Chrome",
+            "window_title": "Facebook \u2013 log in or sign up - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:04.753764",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task View",
+            "window_title": "Task View",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:06.793749",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\blocked_sites.csv - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:08.843367",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:10.881142",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_blocker_ui.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:18.969695",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe_Website_Block.txt - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\ReadMe_Website_Block.txt - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2025-12-29T21:41:20.000477",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\website_block_unblock.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:48.370259",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:49.438032",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:50.468220",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:51.502779",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Google Gemini - Google Chrome",
+            "window_title": "Google Gemini - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:52.531061",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "New Tab - Google Chrome",
+            "window_title": "New Tab - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:57.616924",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Untitled - Google Chrome",
+            "window_title": "Untitled - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:58.645755",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:52:59.137316",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:53:00.368916",
+        "event": "BROWSER_ERROR",
+        "details": {
+            "error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\nSymbols not available. Dumping unresolved backtrace:\n\t0x10f12d3\n\t0x10f1314\n\t0xede52b\n\t0xf1c635\n\t0xf4b3a6\n\t0xf46ed1\n\t0xf46846\n\t0xeaebfd\n\t0xeaf18e\n\t0xeaf65d\n\t0x1345314\n\t0x13408cb\n\t0x135d1aa\n\t0x110b1d8\n\t0x11131dd\n\t0xeae7ab\n\t0xeaddf7\n\t0x14917af\n\t0x766f5d49\n\t0x77aad5db\n\t0x77aad561\n"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:53:00.748437",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2026-01-02T22:53:01.779965",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\track\\activity_monitor.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:37.152789",
+        "event": "SESSION_START",
+        "details": {
+            "status": "monitoring started"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:38.240900",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:41.304589",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "127.0.0.1:8000/myapp/login_get/ and 2 more pages - Personal - Microsoft\u200b Edge",
+            "window_title": "127.0.0.1:8000/myapp/login_get/ and 2 more pages - Personal - Microsoft\u200b Edge",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:42.327680",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Admin Portal | Login and 2 more pages - Personal - Microsoft\u200b Edge",
+            "window_title": "Admin Portal | Login and 2 more pages - Personal - Microsoft\u200b Edge",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:43.366280",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "Task Switching",
+            "window_title": "Task Switching",
+            "category": "other"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:44.395597",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:48.438626",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "data:, - Google Chrome",
+            "window_title": "data:, - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:49.316010",
+        "event": "BROWSER_SESSION_START",
+        "details": {
+            "allowed_site": "www.onlineksrtcswift.com"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:49.468018",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "window_title": "KSRTC-SWIFT | ENTE KSRTC Neo-oprs | KSRTC SWIFT Buses Online Reservation - Google Chrome",
+            "category": "browser"
+        }
+    },
+    {
+        "timestamp": "2026-01-03T02:12:52.653523",
+        "event": "ACTIVE_APPLICATION_CHANGED",
+        "details": {
+            "application": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "window_title": "child_online_safety_web - [G:\\BTech\\child_online_safety\\child_online_safety_web] - ...\\myapp\\views.py - PyCharm 2017.1.2",
+            "category": "code_editor"
+        }
+    }
+]
